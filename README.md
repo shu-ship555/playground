@@ -12,6 +12,7 @@ playground/
 ├── nextjs/                         # Next.js App Router × TypeScript の学習環境
 ├── typescript-learn/               # TypeScript (Vanilla) × Vite の学習環境
 ├── threejs/                        # Three.js × Vite による 3D 描画の練習環境
+├── p5js/                           # p5.js（CDN）によるクリエイティブコーディングの練習環境
 ├── astro/                          # Astro フレームワークの学習環境
 ├── wp/                             # WordPress × Docker のローカル開発環境
 ├── localStrage/                    # localStorage を使ったフォーム実装のサンプル
@@ -89,6 +90,23 @@ Three.js を Vite + npm 管理下で動かすための練習環境です。
 cd threejs
 npm install
 npm run dev
+```
+
+---
+
+### `p5js/`
+[p5.js](https://p5js.org/) をブラウザで動かすためのサンドボックスです。Processing の JavaScript 版にあたります。
+
+| 項目 | 内容 |
+| :--- | :--- |
+| **ライブラリ** | p5.js v2.3（CDN 読み込み） |
+| **技術** | HTML / Vanilla JS |
+| **依存関係** | なし（npm 不要） |
+| **主な内容** | setup / draw の基本、createSlider による GUI |
+
+**起動方法**
+```bash
+open p5js/index.html
 ```
 
 ---
